@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Developer - Resume</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+            color: #333;
+            background: white;
+        }
+        
+        .resume-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            color: #333;
+            font-weight: 300;
+        }
+        
+        .header h2 {
+            margin: 5px 0;
+            font-size: 1.3em;
+            color: #667eea;
+            font-weight: 400;
+        }
+        
+        .contact-info {
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+        
+        .contact-info span {
+            margin: 0 15px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section h3 {
+            color: #667eea;
+            font-size: 1.4em;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 5px;
+        }
+        
+        .job, .education-item, .project-item {
+            margin-bottom: 20px;
+        }
+        
+        .job-title, .degree {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #333;
+        }
+        
+        .company, .school {
+            color: #667eea;
+            font-weight: 500;
+        }
+        
+        .date {
+            float: right;
+            color: #666;
+            font-style: italic;
+        }
+        
+        .job-description, .education-description {
+            margin-top: 8px;
+            margin-left: 0;
+        }
+        
+        .job-description ul, .project-description ul {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+        
+        .job-description li, .project-description li {
+            margin-bottom: 5px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category h4 {
+            color: #667eea;
+            margin-bottom: 8px;
+            font-size: 1em;
+        }
+        
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        
+        .skill-tag {
+            background: #f0f2ff;
+            color: #667eea;
+            padding: 4px 8px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: 500;
+        }
+        
+        .achievements ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .achievements li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .achievements li::before {
+            content: "▸";
+            color: #667eea;
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            
+            .resume-container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            
+            .section {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="resume-container">
+        <div class="header">
+            <h1>Raghav Sharma</h1>
+            <h2>Software Engineer</h2>
+            <div class="contact-info">
+                <span>📧 raghavsharma0411@gmail.com</span>
+                <span>📱 +919604504240</span>
+                <span>🌐 LinkedIn: linkedin.com/in/raghav-sharma-137220222</span>
+                <span>📍 Pune, Maharashtra</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Professional Summary</h3>
+            <p>
+                Enthusiastic engineering graduate with expertise in Python, HTML, CSS, JavaScript, and Django.
+                Ability to learn new software and technologies quickly. Capability to work in teams by providing
+                valuable support. Currently working as Software Engineer Trainee at Yardi Software.
+            </p>
+        </div>
+
+        <div class="section">
+            <h3>Work Experience</h3>
+            
+            <div class="job">
+                <div class="job-title">Software Engineer</div>
+                <div class="company">Yardi • Full-time</div>
+                <div class="date">Jun 2023 - Present • 2 yrs 4 mos</div>
+                <div class="job-description">
+                    <ul>
+                        <li>Develop and maintain scalable web applications using Angular and .NET Core Web API</li>
+                        <li>Create interactive dashboards to display daily business updates and metrics based on specific use cases</li>
+                        <li>Build secure and scalable APIs, optimize SQL queries for performance, and ensure endpoint security</li>
+                        <li>Work in a collaborative team environment and strengthen skills in Git version control and agile development</li>
+                        <li>Technologies: C#, .NET Core and +2 skills</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="job">
+                <div class="job-title">Software Engineer Intern</div>
+                <div class="company">WisdmLabs • Internship</div>
+                <div class="date">Jan 2023 - May 2023 • 5 mos</div>
+                <div class="job-description">
+                    <ul>
+                        <li>Worked on WordPress development, focusing on creating custom themes and plugins</li>
+                        <li>Gained hands-on experience with PHP, WooCommerce, and database management</li>
+                        <li>Collaborated with the team using Git and agile practices</li>
+                        <li>Strengthened skills in backend and frontend development while delivering functional and scalable web solutions</li>
+                        <li>Technologies: Databases, Git and +4 skills</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Technical Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Programming Languages</h4>
+                    <div class="skill-list">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">JAVA</span>
+                        <span class="skill-tag">Angular</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Frameworks & Technologies</h4>
+                    <div class="skill-list">
+                        <span class="skill-tag">Django</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">DotNet Core</span>
+                        <span class="skill-tag">Machine Learning</span>
+                        <span class="skill-tag">WordPress</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h4>Soft Skills</h4>
+                    <div class="skill-list">
+                        <span class="skill-tag">Teamwork</span>
+                        <span class="skill-tag">Fast Learner</span>
+                        <span class="skill-tag">Critical Thinking</span>
+                        <span class="skill-tag">Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Education</h3>
+            <div class="education-item">
+                <div class="degree">Bachelor of Engineering - BE, Information Technology</div>
+                <div class="school">Pimpri Chinchwad Education Trust'S. Pimpri Chinchwad College Of Engineering</div>
+                <div class="date">Aug 2019 - Aug 2023</div>
+                <div class="education-description">
+                    Grade: 9.09 SGPA<br>
+                    Activities and Skills: Data Structures, Object Oriented Design and +2 skills
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h3>Key Projects</h3>
+            <div class="project-item">
+                <div class="job-title">Multiple Disease Prediction using ML</div>
+                <div class="date">Jul 2022 - Aug 2022</div>
+                <div class="project-description">
+                    <p>Associated with Pimpri Chinchwad Education Trust'S. Pimpri Chinchwad College Of Engineering</p>
+                    <ul>
+                        <li>It is Web-Application build using streamlit python library</li>
+                        <li>Machine learning model is used to predict the person have disease or not</li>
+                        <li>Disease include heart disease and diabetes</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="project-item">
+                <div class="job-title">Dictionary And Translation Web Application Using Django</div>
+                <div class="date">Apr 2021 - May 2021</div>
+                <div class="project-description">
+                    <p>Associated with Pimpri Chinchwad Education Trust'S. Pimpri Chinchwad College Of Engineering</p>
+                    <ul>
+                        <li>It is build using django web framework</li>
+                        <li>It is basic web application in which user puts word and gets meaning</li>
+                        <li>synonyms, antonyms and translation</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="project-item">
+                <div class="job-title">Face Mask Recognition using Machine Learning</div>
+                <div class="date">Jan 2021 - Feb 2021</div>
+                <div class="project-description">
+                    <p>Associated with Pimpri Chinchwad Education Trust'S. Pimpri Chinchwad College Of Engineering</p>
+                    <ul>
+                        <li>In the first part of project, I will write a python script using Keras to train face mask detector model</li>
+                        <li>In the second part, we test the results in a real-time webcam using OpenCV</li>
+                        <li>It detect person is wearing mask or not</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section achievements">
+            <h3>Achievements & Certifications</h3>
+            <ul>
+                <li>HTML5 UNIVERSITY OF MICHIGAN, COURSERA</li>
+                <li>CSS3, UNIVERSITY OF MICHIGAN, COURSERA</li>
+                <li>AWS Cloud Foundation</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h3>Hobbies</h3>
+            <ul>
+                <li>Cricket</li>
+                <li>Dancing</li>
+                <li>Learning New Technology</li>
+                <li>Watching Movies And Web-series</li>
+            </ul>
+        </div>
+        
+        <div class="section">
+            <h3>Research Work</h3>
+            <div class="project-item">
+                <div class="job-title">Heart Disease Prediction Using Machine Learning In Python</div>
+                <div class="project-description">
+                    Published research work on heart disease prediction using machine learning algorithms in Python.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
